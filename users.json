@@ -1,0 +1,87 @@
+{
+  "admin": {
+    "password": "c6fee7721fa6f3ad8ae39ac26ca7fe14969db5956eb65ff87057b8ac847acfa8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796692090.4288795
+  },
+  "sami": {
+    "password": "e95469a34511e910b458d3a9626a8f62e2a57fb8a52fa32403b93dc62f9c57d4",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [
+      {
+        "guild_id": "3108017825",
+        "clan_id": "3108017825",
+        "count": 4,
+        "region": "BD",
+        "at": 1796692108.3265228
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695697.6898923
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695704.5781748
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695707.243839
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695713.2087424
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695721.0134554
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695727.7380292
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796695735.7818868
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796700631.8937936
+      },
+      {
+        "guild_id": "3104991716",
+        "clan_id": "3104991716",
+        "count": 4,
+        "region": "BD",
+        "at": 1796708218.309566
+      }
+    ],
+    "created": 1796692098.3821876
+  }
+}
