@@ -75,7 +75,7 @@ class Config:
 
 # Regional IP pools for authentic MajorLogin registration
 REGIONAL_IPS = {
-    "BD": ["202.137.50.18", "27.126.18.222", "110.234.173.41", "202.137.50.18", "110.234.60.254"],
+    "BD": ["103.145.210.140", "103.191.178.178", "103.191.179.228", "103.205.180.12", "103.108.144.50"],
     "IND": ["103.212.144.10", "49.36.128.45", "106.51.72.18", "117.211.89.20"],
     "ME": ["178.130.120.15", "82.167.12.33", "212.100.220.14"],
     "SG": ["103.252.112.5", "118.189.15.22", "165.225.112.44"],
@@ -91,23 +91,22 @@ REGIONAL_AREAS = {
     "ID": [("Jakarta", "A"), ("Surabaya", "B"), ("Bandung", "C")],
     "PK": [("Karachi", "A"), ("Lahore", "B"), ("Islamabad", "C")],
 }
-
 DEVICES = [
-    ("Asus ASUS_AI2501_B", "Android OS 12 / API-31 (SP1A.210812.016.C2)", "Adreno (TM) 640", "OpenGL ES 3.2"),
-    ("Redmi Note 12 Pro", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 618", "OpenGL ES 3.2"),
-    ("Samsung SM-M135F", "Android OS 13 / API-33 (TP1A.220624.014)", "Mali-G68", "OpenGL ES 3.2"),
-    ("Realme RMX3630", "Android OS 12 / API-31 (SP1A.210812.016)", "Adreno (TM) 610", "OpenGL ES 3.2"),
-    ("Vivo V2149", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 642L", "OpenGL ES 3.2"),
-    ("OnePlus CPH2411", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 730", "OpenGL ES 3.2"),
-    ("Poco M4 Pro 5G", "Android OS 12 / API-31 (SP1A.210812.016)", "Mali-G57 MC2", "OpenGL ES 3.2"),
+    ("OnePlus 10 Pro", "Android OS 13 / API-33 (TP1A.220624.014)", "Adreno (TM) 730", "OpenGL ES 3.2"),
+    ("Samsung Galaxy S23 Ultra", "Android OS 14 / API-34 (UP1A.231005.007)", "Adreno (TM) 740", "OpenGL ES 3.2"),
+    ("Xiaomi 13 Pro", "Android OS 14 / API-34 (UKQ1.230804.001)", "Adreno (TM) 740", "OpenGL ES 3.2"),
+    ("Google Pixel 8 Pro", "Android OS 14 / API-34 (UQ1A.240205.002)", "Mali-G715", "OpenGL ES 3.2"),
+    ("ROG Phone 7", "Android OS 13 / API-33 (RKQ1.221114.001)", "Adreno (TM) 740", "OpenGL ES 3.2"),
+    ("Nothing Phone (2)", "Android OS 14 / API-34 (UKQ1.230917.001)", "Adreno (TM) 730", "OpenGL ES 3.2"),
 ]
 
 USER_AGENTS = [
-    "GarenaMSDK/4.0.44(Redmi Note 12 Pro;Android 13;bn;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(Samsung SM-M135F;Android 13;bn;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(Realme RMX3630;Android 12;bn;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(Vivo V2149;Android 13;en;BD;app 1.132.21 2019121229;)",
-    "GarenaMSDK/4.0.44(OnePlus CPH2411;Android 13;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(OnePlus 10 Pro;Android 13;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Samsung Galaxy S23 Ultra;Android 14;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Xiaomi 13 Pro;Android 14;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Google Pixel 8 Pro;Android 14;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(ROG Phone 7;Android 13;en;BD;app 1.132.21 2019121229;)",
+    "GarenaMSDK/4.0.44(Nothing Phone (2);Android 14;en;BD;app 1.132.21 2019121229;)",
 ]
 
 FIELD_22 = bytes.fromhex(
@@ -308,7 +307,7 @@ def fetch_version_config(region: str = "BD", session: Optional[requests.Session]
 
 
 _REAL_CLIENT_PROFILE = {
-    8:  "Android OS 10 / API-29 (QQ3A.200805.001/135998ea76)",
+    8:  "Android OS 12 / API-31 (QQ3A.200805.001/135998ea76)",
     9:  "Handheld",
     12: 1666,
     13: 750,
@@ -318,7 +317,7 @@ _REAL_CLIENT_PROFILE = {
     17: "Adreno (TM) 618",
     18: "OpenGL ES 3.2 V@415.0 (GIT@29668c6, I386ada412e, 1599643163) (Date:09/09/20)",
     24: "Handheld",
-    25: "Xiaomi POCO X3",
+    25: "Samsung SM-G998B",
     57: "7428b253defc164018c604a1ebbfebdf",
     60: 107339,
     61: 98183,
