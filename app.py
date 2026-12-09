@@ -1582,11 +1582,11 @@ async def get_server_time_async() -> Tuple[int, str]:
 
 
 _NEW_DEVICE_NAMES = [
-    "samsung SM-S918B",
-    "samsung SM-S908B",
-    "OnePlus CPH2449",
-    "Xiaomi 2210132G",
-    "Google Pixel 7 Pro",
+    "OnePlus 11",
+    "OnePlus 10 Pro",
+    "Pixel 7 Pro",
+    "Pixel 7",
+    "Samsung SM-S918B",
     "Nothing A065",
 ]
 
